@@ -266,7 +266,7 @@ CREATE TABLE `reviews` (
 
 LOCK TABLES `reviews` WRITE;
 /*!40000 ALTER TABLE `reviews` DISABLE KEYS */;
-INSERT INTO `reviews` VALUES (29,10,7,5,5,5,5,'ngon và rẻ','uploads/reviews/reviews_6af1358ec1f6e3.70465936_29e4dbb6.jpg','approved',0,'2026-11-09 09:53:02'),(30,10,1,5,5,5,5,'tốt đệp vl',NULL,'approved',0,'2026-11-09 09:54:05'),(31,1,7,3,1,5,2,'như ccccccc',NULL,'approved',0,'2026-11-09 09:54:49');
+INSERT INTO `reviews` VALUES (29,10,2,5,5,5,5,'ngon và rẻ','uploads/reviews/reviews_6af1358ec1f6e3.70465936_29e4dbb6.jpg','approved',0,'2026-11-09 09:53:02'),(30,10,1,5,5,5,5,'tốt đệp vl',NULL,'approved',0,'2026-11-09 09:54:05'),(31,1,2,3,1,5,2,'như ccccccc',NULL,'approved',0,'2026-11-09 09:54:49');
 /*!40000 ALTER TABLE `reviews` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -299,7 +299,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (1,'Quản Trị Viên StudySpot AGU','admin@studyspot.vn','$2y$10$Bn3yo9RyTN353VEE3GQzr.F0/x.Mlu52nxXBfeLzQWv2reVU8nVGK','0901234567',NULL,'admin','active','2026-06-01 08:00:00'),(7,'HUYNH NGUYEN PHUONG DONG','dong_dth235628@student.agu.edu.vn','$2y$10$CnudRxlSdb2zkCE4C7T9ZOVoHGfNR7fYHtP2v6MYwRD80qT6ozEsq',NULL,NULL,'user','active','2026-11-09 09:33:47');
+INSERT INTO `users` VALUES (1,'Quản Trị Viên StudySpot AGU','admin@studyspot.vn','$2y$10$Bn3yo9RyTN353VEE3GQzr.F0/x.Mlu52nxXBfeLzQWv2reVU8nVGK','0901234567',NULL,'admin','active','2026-06-01 08:00:00'),(2,'Thành Viên Test','test.member@gmail.com','$2y$10$Bn3yo9RyTN353VEE3GQzr.F0/x.Mlu52nxXBfeLzQWv2reVU8nVGK',NULL,NULL,'user','active','2026-06-01 08:00:00');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 --
