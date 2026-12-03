@@ -23,7 +23,7 @@
 * **Đề tài:** **StudySpot – Nền tảng Review Quán Nước & Cà Phê Học Bài Dành Cho Sinh Viên**
 * **Sinh viên thực hiện:** Huỳnh Nguyễn Phương Đông
 * **Mã số sinh viên (MSSV):** DTH235628
-* **Lớp:** DH23TH (Ngành Tin học / Công nghệ Thông tin)
+* **Lớp:** DH24TH1 (Ngành Tin học / Công nghệ Thông tin)
 * **Email liên hệ:** phuongdong1741@gmail.com
 * **Địa bàn khảo sát thực tế:** Thành phố Long Xuyên, Tỉnh An Giang (Tập trung khu vực quanh cơ sở chính Ung Văn Khiêm & cơ sở cũ Định Mỹ / Trần Hưng Đạo)
 * **Thời gian hoàn thiện:** Tháng 11/2026
